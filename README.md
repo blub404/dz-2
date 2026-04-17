@@ -21,10 +21,6 @@ test:
 build:
   stage: build
   image: docker:latest
-  services:
-    - docker:dind
-  variables:
-    DOCKER_TLS_CERTDIR: ""
   script:
     - docker build -t myapp:$CI_COMMIT_SHORT_SHA .
   tags:
@@ -34,4 +30,5 @@ build:
     
 <img width="1570" height="1267" alt="Снимок экрана 2026-04-17 140801" src="https://github.com/user-attachments/assets/4af04643-eb53-4ee5-a7cc-29ac63190558" />
 <img width="1608" height="1143" alt="Снимок экрана 2026-04-17 150314" src="https://github.com/user-attachments/assets/b985ae23-3fe6-44b9-baa8-c01f1d0ee311" />
+<img width="2534" height="1145" alt="Снимок экрана 2026-04-17 150818" src="https://github.com/user-attachments/assets/d301d321-ec9f-404f-9e49-cf7f87070027" />
 
