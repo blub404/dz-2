@@ -33,4 +33,5 @@ build:
     - yandex
     
 <img width="1570" height="1267" alt="Снимок экрана 2026-04-17 140801" src="https://github.com/user-attachments/assets/4af04643-eb53-4ee5-a7cc-29ac63190558" />
-<img width="1609" height="743" alt="Снимок экрана 2026-04-17 140712" src="https://github.com/user-attachments/assets/e0733ddf-faa0-4cbb-9a11-fb32e88ff61d" />
+<img width="1608" height="1143" alt="Снимок экрана 2026-04-17 150314" src="https://github.com/user-attachments/assets/b985ae23-3fe6-44b9-baa8-c01f1d0ee311" />
+
